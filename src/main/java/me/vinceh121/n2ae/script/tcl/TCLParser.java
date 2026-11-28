@@ -13,6 +13,7 @@ import java.util.Map;
 import java.util.NoSuchElementException;
 import java.util.Scanner;
 import java.util.Stack;
+import java.util.function.Consumer;
 import java.util.regex.Matcher;
 
 import me.vinceh121.n2ae.script.ClassCommandCall;
@@ -33,6 +34,7 @@ public class TCLParser implements IParser {
 	private ScriptHeader header;
 	private LinkedList<ICommandCall> commandCalls = new LinkedList<>();
 	private Map<String, NOBClazz> clazzes = new Hashtable<>();
+	private Consumer<ICommandCall> commandCallListener;
 
 	@Override
 	public void read(final InputStream in) throws IOException, ParseException {
@@ -58,6 +60,7 @@ public class TCLParser implements IParser {
 				scan.useLocale(Locale.ENGLISH);
 				final ICommandCall call = this.readCommand(scan, lineNo);
 				this.commandCalls.add(call);
+				this.fireCallParsed(call);
 			}
 			lineNo++;
 		} while ((line = br.readLine()) != null);
@@ -152,6 +155,12 @@ public class TCLParser implements IParser {
 		}
 	}
 
+	private void fireCallParsed(ICommandCall call) {
+		if (this.commandCallListener != null) {
+			this.commandCallListener.accept(call);
+		}
+	}
+
 	private void readHeader(final BufferedReader br) throws IOException, ParseException {
 		final String headerLine = br.readLine();
 		final Matcher match = NOBParser.PAT_HEADER.matcher(headerLine);
@@ -217,6 +226,14 @@ public class TCLParser implements IParser {
 	@Override
 	public void setClassModel(final Map<String, NOBClazz> classModel) {
 		this.clazzes = classModel;
+	}
+
+	public Consumer<ICommandCall> getCommandCallListener() {
+		return commandCallListener;
+	}
+
+	public void setCommandCallListener(Consumer<ICommandCall> commandCallListener) {
+		this.commandCallListener = commandCallListener;
 	}
 
 	@Override
