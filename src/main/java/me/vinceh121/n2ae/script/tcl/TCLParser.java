@@ -121,11 +121,16 @@ public class TCLParser implements IParser {
 				case USTRING:
 				case CODE:
 					// ASCII between quotes, but doesn't contain quotes either
-					final String rawStr = scan.findInLine("\"[\\p{ASCII}&&[^\"]]*\"");
-					if (rawStr == null || !rawStr.startsWith("\"") || !rawStr.endsWith("\"")) {
-						throw new ParseException("Missing String quotes", 0, lineNo, 0);
+					String rawStr = scan.findInLine("\"[\\p{ASCII}&&[^\"]]*\"");
+
+					if (rawStr != null) {
+						args.add(rawStr.substring(1, rawStr.length() - 1));
+						break;
 					}
-					args.add(rawStr.substring(1, rawStr.length() - 1));
+
+					rawStr = scan.findInLine(" [\\p{ASCII}&&[^\\p{Space}]]*");
+					args.add(rawStr.stripLeading());
+
 					break;
 				case BOOL:
 					final boolean b;
