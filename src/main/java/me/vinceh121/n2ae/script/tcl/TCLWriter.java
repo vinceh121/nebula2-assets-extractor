@@ -11,7 +11,7 @@ import me.vinceh121.n2ae.script.IWriter;
 import me.vinceh121.n2ae.script.NewCommandCall;
 import me.vinceh121.n2ae.script.ScriptHeader;
 import me.vinceh121.n2ae.script.SelCommandCall;
-import me.vinceh121.n2ae.script.UnknownClassCommandCall;
+import me.vinceh121.n2ae.script.UnknownNOBClassCommandCall;
 
 public class TCLWriter implements IWriter {
 	private ScriptHeader header;
@@ -102,11 +102,11 @@ public class TCLWriter implements IWriter {
 				}
 			}
 			writer.println();
-		} else if (call instanceof UnknownClassCommandCall) {
+		} else if (call instanceof UnknownNOBClassCommandCall) {
 			if (!this.keepUnknownCommands) {
 				throw new IllegalStateException("Trying to write unknown class call " + call);
 			}
-			final UnknownClassCommandCall clsCall = (UnknownClassCommandCall) call;
+			final UnknownNOBClassCommandCall clsCall = (UnknownNOBClassCommandCall) call;
 			writer.print("UNK_");
 			writer.print(clsCall.getFourcc());
 			writer.print(" 0x");

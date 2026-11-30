@@ -13,7 +13,7 @@ import me.vinceh121.n2ae.script.IWriter;
 import me.vinceh121.n2ae.script.NewCommandCall;
 import me.vinceh121.n2ae.script.ScriptHeader;
 import me.vinceh121.n2ae.script.SelCommandCall;
-import me.vinceh121.n2ae.script.UnknownClassCommandCall;
+import me.vinceh121.n2ae.script.UnknownNOBClassCommandCall;
 
 public class NOBWriter implements IWriter {
 	private ScriptHeader header;
@@ -87,11 +87,11 @@ public class NOBWriter implements IWriter {
 
 			stream.writeShortLE((short) argsBuf.size());
 			stream.write(argsBuf.toByteArray());
-		} else if (call instanceof UnknownClassCommandCall) {
+		} else if (call instanceof UnknownNOBClassCommandCall) {
 			if (!this.keepUnknownCommands) {
 				throw new IllegalStateException("Trying to write unknown class call " + call);
 			}
-			final UnknownClassCommandCall classCall = (UnknownClassCommandCall) call;
+			final UnknownNOBClassCommandCall classCall = (UnknownNOBClassCommandCall) call;
 			stream.writeIntLE(FourccUtils.fourcc(classCall.getFourcc()));
 			stream.writeShortLE((short) classCall.getArguments().length);
 			stream.write(classCall.getArguments());

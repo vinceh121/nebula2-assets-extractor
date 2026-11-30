@@ -35,6 +35,7 @@ public class TCLParser implements IParser {
 	private LinkedList<ICommandCall> commandCalls = new LinkedList<>();
 	private Map<String, NOBClazz> clazzes = new Hashtable<>();
 	private Consumer<ICommandCall> commandCallListener;
+	private boolean ignoreUnknownCommands;
 
 	@Override
 	public void read(final InputStream in) throws IOException, ParseException {
@@ -44,6 +45,7 @@ public class TCLParser implements IParser {
 	public void read(final BufferedReader br) throws IOException, ParseException {
 		String line = br.readLine();
 		int lineNo = 0;
+
 		if (TCLParser.HEADER_SEPARATOR.equals(line)) {
 			this.readHeader(br);
 			lineNo += 3;
@@ -58,9 +60,16 @@ public class TCLParser implements IParser {
 
 			try (final Scanner scan = new Scanner(line)) {
 				scan.useLocale(Locale.ENGLISH);
-				final ICommandCall call = this.readCommand(scan, lineNo);
-				this.commandCalls.add(call);
-				this.fireCallParsed(call);
+
+				try {
+					final ICommandCall call = this.readCommand(scan, lineNo);
+					this.commandCalls.add(call);
+					this.fireCallParsed(call);
+				} catch (ParseException e) {
+					if (!e.getMessage().startsWith("Unknown command") || !this.ignoreUnknownCommands) {
+						throw e;
+					}
+				}
 			}
 			lineNo++;
 		} while ((line = br.readLine()) != null);
@@ -68,6 +77,7 @@ public class TCLParser implements IParser {
 
 	private ICommandCall readCommand(final Scanner scan, final int lineNo) throws IOException, ParseException {
 		final String cmdName = scan.next();
+
 		if ("new".equals(cmdName)) {
 			final String className = scan.next();
 			final String varName = scan.next();
@@ -79,9 +89,11 @@ public class TCLParser implements IParser {
 		} else if ("sel".equals(cmdName)) {
 			final String path = scan.next();
 			final SelCommandCall call = new SelCommandCall(this.getLastClazz(), path);
+
 			if ("..".equals(path)) {
 				this.classStack.pop();
 			}
+
 			return call;
 		} else {
 			if (!cmdName.startsWith(".")) {
@@ -94,12 +106,9 @@ public class TCLParser implements IParser {
 				throw new ParseException("Unknown command " + cmdName.substring(1), 0, lineNo, 0);
 			}
 
-			final ClassCommandCall call = new ClassCommandCall();
-			call.setClazz(this.getLastClazz());
-			call.setPrototype(cmd);
-
 			final int argCount = cmd.getInArgs().size();
 			final List<Object> args = new ArrayList<>();
+
 			for (int i = 0; i < argCount; i++) {
 				final NOBType arg = cmd.getInArgs().get(i);
 				switch (arg) {
@@ -155,7 +164,11 @@ public class TCLParser implements IParser {
 				throw new ParseException("Too many arguments, expected " + cmd.getInArgs().size(), 0, lineNo, 0);
 			}
 
+			final ClassCommandCall call = new ClassCommandCall();
+			call.setClazz(this.getLastClazz());
+			call.setPrototype(cmd);
 			call.setArguments(args.toArray());
+
 			return call;
 		}
 	}
@@ -250,5 +263,13 @@ public class TCLParser implements IParser {
 	@Override
 	public boolean isKeepUnknownCommands() {
 		throw new UnsupportedOperationException("TCLParser#isKeepUnknownCommands() is not implemented");
+	}
+
+	public boolean isIgnoreUnknownCommands() {
+		return ignoreUnknownCommands;
+	}
+
+	public void setIgnoreUnknownCommands(boolean ignoreUnknownCommands) {
+		this.ignoreUnknownCommands = ignoreUnknownCommands;
 	}
 }

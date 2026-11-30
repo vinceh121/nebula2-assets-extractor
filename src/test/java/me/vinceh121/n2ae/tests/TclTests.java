@@ -1,6 +1,8 @@
 package me.vinceh121.n2ae.tests;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.File;
 import java.io.IOException;
@@ -64,5 +66,38 @@ public class TclTests {
 								model.get("nclan"),
 								new Object[] { "j_scout01", "j_scout011" }))),
 				tclParser.getCalls());
+	}
+
+	@Test
+	public void unknownCommandException() {
+		assertThrows(ParseException.class, () -> {
+			final Map<String, NOBClazz> model = this.mapper.readValue(new File("./project-nomads.classmodel.json"),
+					new TypeReference<Map<String, NOBClazz>>() {
+					});
+
+			final IParser tclParser = new TCLParser();
+			tclParser.setClassModel(model);
+			tclParser.getClassStack().push("nclan");
+			tclParser.read("""
+					.thismethoddoesnotexist "bla"
+					""");
+		});
+	}
+
+	@Test
+	public void ignoreUnknownCommands() throws StreamReadException, DatabindException, IOException, ParseException {
+		final Map<String, NOBClazz> model = this.mapper.readValue(new File("./project-nomads.classmodel.json"),
+				new TypeReference<Map<String, NOBClazz>>() {
+				});
+
+		final TCLParser tclParser = new TCLParser();
+		tclParser.setIgnoreUnknownCommands(true);
+		tclParser.setClassModel(model);
+		tclParser.getClassStack().push("nclan");
+		tclParser.read("""
+				.thismethoddoesnotexist "bla"
+				""");
+
+		assertTrue(tclParser.getCalls().isEmpty());
 	}
 }

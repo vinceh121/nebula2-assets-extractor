@@ -3,15 +3,15 @@ package me.vinceh121.n2ae.script;
 import java.util.Arrays;
 import java.util.Objects;
 
-public class UnknownClassCommandCall implements ICommandCall {
+public class UnknownNOBClassCommandCall implements ICommandCall {
 	private NOBClazz clazz;
 	private String fourcc;
 	private byte[] arguments;
 
-	public UnknownClassCommandCall() {
+	public UnknownNOBClassCommandCall() {
 	}
 
-	public UnknownClassCommandCall(final NOBClazz clazz, final String fourcc, final byte[] arguments) {
+	public UnknownNOBClassCommandCall(final NOBClazz clazz, final String fourcc, final byte[] arguments) {
 		this.clazz = clazz;
 		this.fourcc = fourcc;
 		this.arguments = arguments;
@@ -62,14 +62,14 @@ public class UnknownClassCommandCall implements ICommandCall {
 		if (this.getClass() != obj.getClass()) {
 			return false;
 		}
-		final UnknownClassCommandCall other = (UnknownClassCommandCall) obj;
+		final UnknownNOBClassCommandCall other = (UnknownNOBClassCommandCall) obj;
 		return Arrays.equals(this.arguments, other.arguments) && Objects.equals(this.clazz, other.clazz)
 				&& Objects.equals(this.fourcc, other.fourcc);
 	}
 
 	@Override
 	public String toString() {
-		return "UnknownClassCommandCall [clazz=" + this.clazz + ", fourcc=" + this.fourcc + ", arguments="
+		return "UnknownNOBClassCommandCall [clazz=" + this.clazz + ", fourcc=" + this.fourcc + ", arguments="
 				+ Arrays.toString(this.arguments) + "]";
 	}
 }

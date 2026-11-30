@@ -22,7 +22,7 @@ import me.vinceh121.n2ae.script.NOBType;
 import me.vinceh121.n2ae.script.NewCommandCall;
 import me.vinceh121.n2ae.script.ScriptHeader;
 import me.vinceh121.n2ae.script.SelCommandCall;
-import me.vinceh121.n2ae.script.UnknownClassCommandCall;
+import me.vinceh121.n2ae.script.UnknownNOBClassCommandCall;
 
 public class NOBParser implements IParser {
 	public static final Pattern PAT_HEADER = Pattern.compile("\\$parser\\:([a-z]+)\\$ \\$class\\:([a-z]+)\\$");
@@ -78,7 +78,7 @@ public class NOBParser implements IParser {
 				if (this.keepUnknownCommands) {
 					System.err.println("Writing unknown " + Integer.toHexString(cmdFourcc) + " " + fourcc);
 					final byte[] args = stream.readNBytes(argLength);
-					final UnknownClassCommandCall call = new UnknownClassCommandCall(this.getLastClazz(),
+					final UnknownNOBClassCommandCall call = new UnknownNOBClassCommandCall(this.getLastClazz(),
 							FourccUtils.fourccToString(cmdFourcc),
 							args);
 					return call;
