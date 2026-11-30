@@ -100,4 +100,29 @@ public class TclTests {
 
 		assertTrue(tclParser.getCalls().isEmpty());
 	}
+
+	@Test
+	public void testMixedStringQuotes() throws StreamReadException, DatabindException, IOException, ParseException {
+		final Map<String, NOBClazz> model = this.mapper.readValue(new File("./project-nomads.classmodel.json"),
+				new TypeReference<Map<String, NOBClazz>>() {
+				});
+
+		final IParser tclParser = new TCLParser();
+		tclParser.setClassModel(model);
+		tclParser.getClassStack().push("nclan");
+		tclParser.read("""
+				.createandselvehiclewithname j_scout01 "j_scout011"
+				.createandselvehiclewithname "j_scout01" j_scout011
+				""");
+
+		assertEquals(
+				new LinkedList<>(
+						List.of(new ClassCommandCall(model.get("nclan").getMethodByName("createandselvehiclewithname"),
+								model.get("nclan"),
+								new Object[] { "j_scout01", "j_scout011" }),
+								new ClassCommandCall(model.get("nclan").getMethodByName("createandselvehiclewithname"),
+										model.get("nclan"),
+										new Object[] { "j_scout01", "j_scout011" }))),
+				tclParser.getCalls());
+	}
 }

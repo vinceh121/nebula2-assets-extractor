@@ -6,6 +6,7 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.util.ArrayList;
 import java.util.Hashtable;
+import java.util.InputMismatchException;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Locale;
@@ -130,15 +131,13 @@ public class TCLParser implements IParser {
 				case USTRING:
 				case CODE:
 					// ASCII between quotes, but doesn't contain quotes either
-					String rawStr = scan.findInLine("\"[\\p{ASCII}&&[^\"]]*\"");
-
-					if (rawStr != null) {
-						args.add(rawStr.substring(1, rawStr.length() - 1));
-						break;
+					try {
+						final String quotedStr = scan.next("\"[\\p{ASCII}&&[^\"]]*\"");
+						args.add(quotedStr.substring(1, quotedStr.length() - 1));
+					} catch (InputMismatchException e) {
+						final String unquotedStr = scan.next("[\\p{ASCII}&&[^\\p{Space}]]*");
+						args.add(unquotedStr);
 					}
-
-					rawStr = scan.findInLine(" [\\p{ASCII}&&[^\\p{Space}]]*");
-					args.add(rawStr.stripLeading());
 
 					break;
 				case BOOL:
