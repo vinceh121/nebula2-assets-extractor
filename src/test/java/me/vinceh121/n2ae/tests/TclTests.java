@@ -115,14 +115,42 @@ public class TclTests {
 				.createandselvehiclewithname "j_scout01" j_scout011
 				""");
 
-		assertEquals(
-				new LinkedList<>(
-						List.of(new ClassCommandCall(model.get("nclan").getMethodByName("createandselvehiclewithname"),
-								model.get("nclan"),
-								new Object[] { "j_scout01", "j_scout011" }),
-								new ClassCommandCall(model.get("nclan").getMethodByName("createandselvehiclewithname"),
-										model.get("nclan"),
-										new Object[] { "j_scout01", "j_scout011" }))),
+		assertEquals(new LinkedList<>(List.of(
+				new ClassCommandCall(model.get("nclan").getMethodByName("createandselvehiclewithname"),
+						model.get("nclan"),
+						new Object[] { "j_scout01", "j_scout011" }),
+				new ClassCommandCall(model.get("nclan").getMethodByName("createandselvehiclewithname"),
+						model.get("nclan"),
+						new Object[] { "j_scout01", "j_scout011" }))),
 				tclParser.getCalls());
+	}
+
+	@Test
+	public void parseEncounter() throws IOException, ParseException {
+		final Map<String, NOBClazz> model = this.mapper.readValue(new File("./project-nomads.classmodel.json"),
+				new TypeReference<Map<String, NOBClazz>>() {
+				});
+		final byte[] orig = TclTests.class.getClassLoader().getResourceAsStream("encounter_intro.n").readAllBytes();
+
+		final TCLParser parser = new TCLParser();
+		parser.setClassModel(model);
+		parser.setIgnoreUnknownCommands(true);
+
+		parser.getClassStack().push("nrealworld");
+
+		parser.setCommandCallListener(call -> {
+			if (call instanceof ClassCommandCall c) {
+				switch (c.getPrototype().getName()) {
+				case "createandselclan":
+					parser.getClassStack().push("nclan");
+					break;
+				case "createandselvehiclewithname":
+					parser.getClassStack().push("nvehicle");
+					break;
+				}
+			}
+		});
+
+		parser.read(orig);
 	}
 }

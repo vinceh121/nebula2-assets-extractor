@@ -1,0 +1,4021 @@
+# ---
+# $parser:ntclserver$ $class:nrealworld$
+# ---
+
+#
+# Clan.
+#
+.createandselclan
+.setrealname "Anton Guenther"
+.setfaction 0
+.setcurrentenergy 10000
+.setbasemaximum 10000
+.setasuser false
+.setnoticeenergy false
+.setenvironment true
+.setclancolor 0 0 0
+
+
+#
+# Entity 'weather_normal1'.
+#
+.createandselvehiclewithname weather_normal weather_normal1
+.setposition 0 0 0
+.setdirection 0 0 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setareaofeffect 500
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'sky2'.
+#
+.createandselvehiclewithname sky sky2
+.setposition 0 0 0
+.setdirection 0 0 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'skybox013'.
+#
+.createandselvehiclewithname skybox01 skybox013
+.setposition 0 0 0
+.setdirection 0 0 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'weather_intro4'.
+#
+.createandselvehiclewithname weather_intro weather_intro4
+.setposition 0 0 0
+.setdirection 0 0 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setareaofeffect 100000
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 't_walkover5'.
+#
+.createandselvehiclewithname t_walkover t_walkover5
+.setposition -7675.907132 -118.0554305 -5932.151675
+.setdirection 0 -1.998802646e-014 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setnumcycles 1
+.setfilter playermaennel
+.settriggerradius 12.72983979
+.setthrowevents true
+.seteventslot walkover "playertrifftbasalt"
+sel ..
+
+sel ../..
+#
+# Clan.
+#
+.createandselclan
+.setrealname "Anton Guenther"
+.setfaction 0
+.setcurrentenergy 10000
+.setbasemaximum 10000
+.setasuser false
+.setnoticeenergy false
+.setenvironment true
+.setclancolor 0 0 0
+
+
+#
+# Entity 'wolke106'.
+#
+.createandselvehiclewithname wolke10 wolke106
+.setposition -7043.899203 -183.6754509 -3929.271777
+.setdirection 34.18657518 447.0376246 33.2841343
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke107'.
+#
+.createandselvehiclewithname wolke10 wolke107
+.setposition -7925.801117 -147.13815 -2084.742414
+.setdirection -2.474856136 118.7467917 -10.83098519
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke108'.
+#
+.createandselvehiclewithname wolke10 wolke108
+.setposition -7769.965371 -124.91524 -3944.977883
+.setdirection -80.93922646 98.96053809 -97.62223267
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke109'.
+#
+.createandselvehiclewithname wolke10 wolke109
+.setposition -6891.523368 -235.8805998 -3297.929273
+.setdirection -333.7734082 113.8364339 -118.9492784
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1010'.
+#
+.createandselvehiclewithname wolke10 wolke1010
+.setposition -7101.069685 -345.2345946 -2665.839247
+.setdirection 34.18657518 447.0376246 33.2841343
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1011'.
+#
+.createandselvehiclewithname wolke10 wolke1011
+.setposition -6603.278986 -221.9775041 -1864.473728
+.setdirection -229.2684497 132.2089814 -38.93936833
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1012'.
+#
+.createandselvehiclewithname wolke10 wolke1012
+.setposition -7689.829568 -235.2379454 -4727.369588
+.setdirection 34.18657518 447.0376246 33.2841343
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1013'.
+#
+.createandselvehiclewithname wolke10 wolke1013
+.setposition -6722.657126 -71.80410025 -6771.049143
+.setdirection 177.9598599 395.3435716 177.9526534
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1014'.
+#
+.createandselvehiclewithname wolke10 wolke1014
+.setposition -8056.97505 -312.4202724 -5261.262293
+.setdirection -16.98896475 601.7249387 -178.4645352
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1015'.
+#
+.createandselvehiclewithname wolke10 wolke1015
+.setposition -8232.380005 -226.9821223 -1218.728122
+.setdirection 6.190799661 219.3841871 0.01250713496
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1016'.
+#
+.createandselvehiclewithname wolke10 wolke1016
+.setposition -7889.389795 -386.2767918 -5800.005965
+.setdirection 0 60.18733704 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1017'.
+#
+.createandselvehiclewithname wolke10 wolke1017
+.setposition -6935.074137 -228.9219693 -5515.42516
+.setdirection 34.18657518 447.0376246 33.2841343
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1018'.
+#
+.createandselvehiclewithname wolke10 wolke1018
+.setposition -7019.533242 -212.5776937 -4801.550335
+.setdirection -397.4757355 106.3427223 -200.09006
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1019'.
+#
+.createandselvehiclewithname wolke10 wolke1019
+.setposition -8057.168029 -202.3720704 -4841.238758
+.setdirection -42.97579919 -57.25654267 28.07419979
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1020'.
+#
+.createandselvehiclewithname wolke10 wolke1020
+.setposition -7803.19597 -266.9319826 -3163.363251
+.setdirection 7.019583574e-015 243.122776 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1021'.
+#
+.createandselvehiclewithname wolke10 wolke1021
+.setposition -6228.584751 -224.0195374 -1429.642176
+.setdirection 190.2442134 310.9748027 -158.3780941
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1022'.
+#
+.createandselvehiclewithname wolke10 wolke1022
+.setposition -7378.313164 -583.2636658 -4956.245699
+.setdirection 0 60.18733704 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1023'.
+#
+.createandselvehiclewithname wolke10 wolke1023
+.setposition -6416.424651 -61.63564934 -2502.003249
+.setdirection -182.999665 121.7404872 -2.682241294
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1024'.
+#
+.createandselvehiclewithname wolke10 wolke1024
+.setposition -6831.813264 -306.1964424 -6977.036732
+.setdirection 34.18657518 447.0376246 33.2841343
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1025'.
+#
+.createandselvehiclewithname wolke10 wolke1025
+.setposition -6725.004109 -289.8521668 -6093.475534
+.setdirection -397.4757355 106.3427223 -200.09006
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1026'.
+#
+.createandselvehiclewithname wolke10 wolke1026
+.setposition -8245.717388 -373.8691239 -6165.216045
+.setdirection -397.4757355 106.3427223 -200.09006
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1027'.
+#
+.createandselvehiclewithname wolke10 wolke1027
+.setposition -7421.055942 -228.9219693 -7251.501185
+.setdirection 178.3208333 367.7003586 178.9081029
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1028'.
+#
+.createandselvehiclewithname wolke10 wolke1028
+.setposition -8373.473387 -27.24022267 -7037.367201
+.setdirection 34.18657518 447.0376246 33.2841343
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1029'.
+#
+.createandselvehiclewithname wolke10 wolke1029
+.setposition -7960.599078 -234.2019173 -7230.576697
+.setdirection -370.0352255 169.2581391 -165.6380396
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1030'.
+#
+.createandselvehiclewithname wolke10 wolke1030
+.setposition -7434.27301 -394.0967926 -5524.999352
+.setdirection 0 60.18733704 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1031'.
+#
+.createandselvehiclewithname wolke10 wolke1031
+.setposition -8215.870035 -339.0193088 -6830.023364
+.setdirection -397.4757355 106.3427223 -200.09006
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1132'.
+#
+.createandselvehiclewithname wolke11 wolke1132
+.setposition -4770.375473 167.1467734 685.5340783
+.setdirection 0 -57.5 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1033'.
+#
+.createandselvehiclewithname wolke10 wolke1033
+.setposition -4228.346201 -189.4499412 2500.712861
+.setdirection 7.019583574e-015 226.5 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1034'.
+#
+.createandselvehiclewithname wolke10 wolke1034
+.setposition -3468.261533 -77.39032732 2349.383311
+.setdirection 0 36.5 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1035'.
+#
+.createandselvehiclewithname wolke10 wolke1035
+.setposition -4285.501249 -121.9517936 1561.359183
+.setdirection 7.019583574e-015 226.5 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1036'.
+#
+.createandselvehiclewithname wolke10 wolke1036
+.setposition -5143.064598 -121.9517936 1860.673407
+.setdirection 172.6745089 30.60133173 -9.359538304
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1037'.
+#
+.createandselvehiclewithname wolke10 wolke1037
+.setposition -5611.519284 -125.9630858 1038.021979
+.setdirection 189 -235.2029398 -171.1582628
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1038'.
+#
+.createandselvehiclewithname wolke10 wolke1038
+.setposition -6584.734344 -179.9887687 1123.623168
+.setdirection -179.7494343 54.47592578 -8.490010996
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1039'.
+#
+.createandselvehiclewithname wolke10 wolke1039
+.setposition -6138.423066 -432.4465482 653.3092132
+.setdirection 163.6199329 -41.03397819 -168.9342126
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1040'.
+#
+.createandselvehiclewithname wolke10 wolke1040
+.setposition -7549.233116 -432.4465482 -588.8501782
+.setdirection 11.68883677 92.08882488 12.2854544
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1041'.
+#
+.createandselvehiclewithname wolke10 wolke1041
+.setposition -2994.493934 -121.9517936 3521.729563
+.setdirection 0 -38.5 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1042'.
+#
+.createandselvehiclewithname wolke10 wolke1042
+.setposition -3465.79475 -106.3884618 3147.17181
+.setdirection 7.019583574e-015 226.5 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1043'.
+#
+.createandselvehiclewithname wolke10 wolke1043
+.setposition -6149.910627 -121.6875921 -300.5167861
+.setdirection -3.345920088 -23.78305816 -170.1967877
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'wolke1044'.
+#
+.createandselvehiclewithname wolke10 wolke1044
+.setposition -7136.869426 291.091302 -3924.433532
+.setdirection 34.18657518 447.0376246 33.2841343
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+sel ../..
+#
+# Clan.
+#
+.createandselclan
+.setrealname "Anton Guenther"
+.setfaction 0
+.setcurrentenergy 10000
+.setbasemaximum 10000
+.setasuser false
+.setnoticeenergy false
+.setenvironment false
+.setclancolor 0 0 0
+
+#
+# Island 'island_fels0745'.
+#
+.createandselvehiclewithname island_fels07 island_fels0745
+.setposition -7820.84657 -16.82745952 -2031.07806
+.setdirection 0 0 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels146'.
+#
+.createandselvehiclewithname island_fels1 island_fels146
+.setposition -6883.313102 67.05355876 -3507.113591
+.setdirection 0 55.43358017 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels147'.
+#
+.createandselvehiclewithname island_fels1 island_fels147
+.setposition -7672.743114 20.17786297 -4171.739817
+.setdirection -0.7713847216 -55.90730763 -1.554572386
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels148'.
+#
+.createandselvehiclewithname island_fels1 island_fels148
+.setposition -6940.714295 130.9473343 -4078.114904
+.setdirection 0 295.0676705 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels0749'.
+#
+.createandselvehiclewithname island_fels07 island_fels0749
+.setposition -8013.062862 72.79387365 -2690.92613
+.setdirection -15.27125485 -84.91844353 15.91236167
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels0750'.
+#
+.createandselvehiclewithname island_fels07 island_fels0750
+.setposition -6820.516623 33.51092138 -3347.394327
+.setdirection 1.427907611 -159.4233307 0.1963974406
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels151'.
+#
+.createandselvehiclewithname island_fels1 island_fels151
+.setposition -7223.770862 -17.03968421 -4001.441486
+.setdirection 7.019583574e-015 176.1238973 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels152'.
+#
+.createandselvehiclewithname island_fels1 island_fels152
+.setposition -7959.961855 3.095228149 -2792.442057
+.setdirection 0 -34.42522126 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels0753'.
+#
+.createandselvehiclewithname island_fels07 island_fels0753
+.setposition -7638.96377 -213.1277314 -3104.830511
+.setdirection 0.707095407 172.7511836 -1.245944303
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels454'.
+#
+.createandselvehiclewithname island_fels4 island_fels454
+.setposition -7027.006415 -166.0154699 -3275.084773
+.setdirection 7.019583574e-015 -159.8386596 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels455'.
+#
+.createandselvehiclewithname island_fels4 island_fels455
+.setposition -7812.868009 -45.70916678 -3008.176214
+.setdirection 7.019583574e-015 154.3216972 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels456'.
+#
+.createandselvehiclewithname island_fels4 island_fels456
+.setposition -7212.020964 61.95341037 -4060.568694
+.setdirection 0 -37.03179076 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels457'.
+#
+.createandselvehiclewithname island_fels4 island_fels457
+.setposition -7658.020144 87.4609297 -4217.351008
+.setdirection 7.019583574e-015 -115.8195013 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels458'.
+#
+.createandselvehiclewithname island_fels4 island_fels458
+.setposition -7970.83984 37.81617793 -2282.861338
+.setdirection 0 -37.03179076 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels159'.
+#
+.createandselvehiclewithname island_fels1 island_fels159
+.setposition -6761.189542 20.97754102 -2083.342937
+.setdirection 0 55.43358017 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels160'.
+#
+.createandselvehiclewithname island_fels1 island_fels160
+.setposition -6925.828913 -21.68226823 -2749.566999
+.setdirection 0 295.0676705 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels0761'.
+#
+.createandselvehiclewithname island_fels07 island_fels0761
+.setposition -6698.393063 -12.56509635 -1923.623673
+.setdirection 1.427907611 -159.4233307 0.1963974406
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels162'.
+#
+.createandselvehiclewithname island_fels1 island_fels162
+.setposition -7147.072573 -91.78183009 -2499.981066
+.setdirection 7.019583574e-015 176.1238973 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels463'.
+#
+.createandselvehiclewithname island_fels4 island_fels463
+.setposition -7110.875837 -12.78873551 -2520.462124
+.setdirection 0 -37.03179076 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels164'.
+#
+.createandselvehiclewithname island_fels1 island_fels164
+.setposition -7586.644659 -53.67395945 -4876.212715
+.setdirection 0 295.0676705 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels165'.
+#
+.createandselvehiclewithname island_fels1 island_fels165
+.setposition -7544.696974 -57.23186237 -4519.986931
+.setdirection 7.019583574e-015 176.1238973 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels466'.
+#
+.createandselvehiclewithname island_fels4 island_fels466
+.setposition -7532.947076 21.76123222 -4579.114139
+.setdirection 0 -37.03179076 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels167'.
+#
+.createandselvehiclewithname island_fels1 island_fels167
+.setposition -7058.994696 -3.747499344 -4568.295768
+.setdirection 7.019583574e-015 176.1238973 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels168'.
+#
+.createandselvehiclewithname island_fels1 island_fels168
+.setposition -6234.317218 -22.75987595 -1581.833661
+.setdirection 0 295.0676705 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels169'.
+#
+.createandselvehiclewithname island_fels1 island_fels169
+.setposition -7971.216455 39.17818828 -4562.448915
+.setdirection 0 55.43358017 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels170'.
+#
+.createandselvehiclewithname island_fels1 island_fels170
+.setposition -7910.611082 43.32688185 -4933.972685
+.setdirection 7.019583574e-015 547.613996 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels471'.
+#
+.createandselvehiclewithname island_fels4 island_fels471
+.setposition -7996.903202 180.9148343 -4130.942553
+.setdirection 7.019583574e-015 -159.8386596 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels172'.
+#
+.createandselvehiclewithname island_fels1 island_fels172
+.setposition -8142.416054 -129.2922883 -5275.878814
+.setdirection 7.019583574e-015 176.1238973 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels173'.
+#
+.createandselvehiclewithname island_fels1 island_fels173
+.setposition -7037.907828 -40.84784697 -5127.999718
+.setdirection 0 55.43358017 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels174'.
+#
+.createandselvehiclewithname island_fels1 island_fels174
+.setposition -6872.988095 -64.60375825 -5844.068189
+.setdirection 0 295.0676705 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels0775'.
+#
+.createandselvehiclewithname island_fels07 island_fels0775
+.setposition -6975.111349 -74.39048434 -4968.280453
+.setdirection 1.427907611 -159.4233307 0.1963974406
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels176'.
+#
+.createandselvehiclewithname island_fels1 island_fels176
+.setposition -7089.147884 -83.06192869 -5425.671942
+.setdirection 7.019583574e-015 176.1238973 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels477'.
+#
+.createandselvehiclewithname island_fels4 island_fels477
+.setposition -7181.601141 -142.7125637 -4895.970899
+.setdirection 7.019583574e-015 -159.8386596 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels478'.
+#
+.createandselvehiclewithname island_fels4 island_fels478
+.setposition -7077.397986 -4.068834103 -5484.79915
+.setdirection 0 -37.03179076 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels179'.
+#
+.createandselvehiclewithname island_fels1 island_fels179
+.setposition -6574.335208 105.9827014 -2720.872458
+.setdirection -2.659609654 53.49119707 -0.8655948004
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels0780'.
+#
+.createandselvehiclewithname island_fels07 island_fels0780
+.setposition -8250.458085 72.44006404 -1329.527347
+.setdirection 176.7796802 -151.9788029 0.8017363085
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels181'.
+#
+.createandselvehiclewithname island_fels1 island_fels181
+.setposition -6743.378695 -118.1223201 -6419.924917
+.setdirection 0 55.43358017 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels182'.
+#
+.createandselvehiclewithname island_fels1 island_fels182
+.setposition -7133.320193 -141.8782314 -6952.60368
+.setdirection 0 295.0676705 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels0783'.
+#
+.createandselvehiclewithname island_fels07 island_fels0783
+.setposition -6680.582216 -151.6649575 -6260.205652
+.setdirection 1.427907611 -159.4233307 0.1963974406
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels184'.
+#
+.createandselvehiclewithname island_fels1 island_fels184
+.setposition -7349.479981 -160.3364018 -6534.207433
+.setdirection 7.019583574e-015 176.1238973 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels485'.
+#
+.createandselvehiclewithname island_fels4 island_fels485
+.setposition -6887.072008 -219.9870368 -6187.896098
+.setdirection 7.019583574e-015 -159.8386596 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels486'.
+#
+.createandselvehiclewithname island_fels4 island_fels486
+.setposition -7337.730083 -81.34330723 -6593.33464
+.setdirection 0 -37.03179076 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels187'.
+#
+.createandselvehiclewithname island_fels1 island_fels187
+.setposition -8029.932706 -259.6982618 -6301.649499
+.setdirection 0 55.43358017 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels0788'.
+#
+.createandselvehiclewithname island_fels07 island_fels0788
+.setposition -8149.266391 -293.2408992 -6323.422469
+.setdirection 1.427907611 -159.4233307 0.1963974406
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels189'.
+#
+.createandselvehiclewithname island_fels1 island_fels189
+.setposition -7222.467777 -64.60375825 -7208.841589
+.setdirection 0 295.0676705 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels190'.
+#
+.createandselvehiclewithname island_fels1 island_fels190
+.setposition -7575.129689 -83.06192869 -7161.747967
+.setdirection 7.019583574e-015 176.1238973 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels491'.
+#
+.createandselvehiclewithname island_fels4 island_fels491
+.setposition -7563.379791 -4.068834103 -7220.875175
+.setdirection 0 -37.03179076 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels192'.
+#
+.createandselvehiclewithname island_fels1 island_fels192
+.setposition -8202.672128 -134.8006076 -5939.078715
+.setdirection 0 55.43358017 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels193'.
+#
+.createandselvehiclewithname island_fels1 island_fels193
+.setposition -8169.302308 137.0779883 -7045.098494
+.setdirection 0 295.0676705 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels0794'.
+#
+.createandselvehiclewithname island_fels07 island_fels0794
+.setposition -7916.177186 -96.01470796 -7397.306815
+.setdirection 1.427907611 -159.4233307 0.1963974406
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels195'.
+#
+.createandselvehiclewithname island_fels1 island_fels195
+.setposition -8527.547134 118.6198179 -6947.613983
+.setdirection 7.019583574e-015 176.1238973 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels496'.
+#
+.createandselvehiclewithname island_fels4 island_fels496
+.setposition -7409.589294 -158.0812994 -5894.233571
+.setdirection 7.019583574e-015 -159.8386596 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels497'.
+#
+.createandselvehiclewithname island_fels4 island_fels497
+.setposition -8515.797236 197.6129125 -7006.741191
+.setdirection 0 -37.03179076 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels198'.
+#
+.createandselvehiclewithname island_fels1 island_fels198
+.setposition -7227.577004 -187.1575263 -5902.993667
+.setdirection 0 55.43358017 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels0799'.
+#
+.createandselvehiclewithname island_fels07 island_fels0799
+.setposition -7400.145297 -259.8068865 -5867.218188
+.setdirection 1.427907611 -159.4233307 0.1963974406
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels1100'.
+#
+.createandselvehiclewithname island_fels1 island_fels1100
+.setposition -8092.834546 -99.95079252 -6617.515761
+.setdirection 0 55.43358017 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels07101'.
+#
+.createandselvehiclewithname island_fels07 island_fels07101
+.setposition -7578.464745 -108.8715025 -3838.885252
+.setdirection -183.6821774 159.3682646 -182.9590915
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels1102'.
+#
+.createandselvehiclewithname island_fels1 island_fels1102
+.setposition -8490.477694 -53.67395945 -1022.54845
+.setdirection 0 295.0676705 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels1103'.
+#
+.createandselvehiclewithname island_fels1 island_fels1103
+.setposition -8448.530008 -57.23186237 -666.3226666
+.setdirection 7.019583574e-015 176.1238973 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels4104'.
+#
+.createandselvehiclewithname island_fels4 island_fels4104
+.setposition -8436.780111 21.76123222 -725.4498742
+.setdirection 0 -37.03179076 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels1105'.
+#
+.createandselvehiclewithname island_fels1 island_fels1105
+.setposition -8666.543013 -127.8440202 -1845.928765
+.setdirection 7.019583574e-015 176.1238973 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels1106'.
+#
+.createandselvehiclewithname island_fels1 island_fels1106
+.setposition -7941.740863 -40.84784697 -1274.335453
+.setdirection 0 55.43358017 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels07107'.
+#
+.createandselvehiclewithname island_fels07 island_fels07107
+.setposition -7878.944384 -74.39048434 -1114.616189
+.setdirection -4.695457134 -73.44160085 5.199894469
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_fels4108'.
+#
+.createandselvehiclewithname island_fels4 island_fels4108
+.setposition -8008.24608 -376.6238737 -1453.143613
+.setdirection 7.019583574e-015 -159.8386596 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+sel ../..
+#
+# Clan.
+#
+.createandselclan
+.setrealname "Anton Guenther"
+.setfaction 0
+.setcurrentenergy 10000
+.setbasemaximum 10000
+.setasuser false
+.setnoticeenergy false
+.setenvironment false
+.setclancolor 0 0 0
+
+#
+# Island 'island_c2p8_1109'.
+#
+.createandselvehiclewithname island_c2p8_1 island_c2p8_1109
+.setposition -6041.137597 -146.1137062 1643.728201
+.setdirection 7.019583574e-015 175.5 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Building 'tree14110'.
+#
+.createandselvehiclewithname tree14 tree14110
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -73.38163716 -0.4045149728 16.67183532 7.019583574e-015 234.6153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14110
+
+#
+# Building 'tree14111'.
+#
+.createandselvehiclewithname tree14 tree14111
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -82.47511827 -3.706843786 50.62462698 -93.01763352 -75.2816906 94.95653786
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14111
+
+#
+# Building 'tree14112'.
+#
+.createandselvehiclewithname tree14 tree14112
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -59.14089143 -0.4045149728 10.74022891 7.019583574e-015 234.6153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14112
+
+#
+# Building 'tree14113'.
+#
+.createandselvehiclewithname tree14 tree14113
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -67.17228227 1.318038579 38.81156061 -170.644673 -26.03766492 172.539104
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14113
+
+#
+# Building 'tree14114'.
+#
+.createandselvehiclewithname tree14 tree14114
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -123.3457117 -2.849922126 -33.01386406 7.019583574e-015 234.6153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14114
+
+#
+# Building 'tree24115'.
+#
+.createandselvehiclewithname tree24 tree24115
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -84.86222899 -4.93710771 37.95633637 -176.3820344 -3.113133189 175.6615642
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree24115
+
+#
+# Building 'tree24116'.
+#
+.createandselvehiclewithname tree24 tree24116
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -90.84580258 -7.120555775 55.50850885 7.019583574e-015 143.1928062 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree24116
+
+#
+# Building 'tree14117'.
+#
+.createandselvehiclewithname tree14 tree14117
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -31.54635961 0.7588669893 53.37867122 0 -84.39749962 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14117
+
+#
+# Building 'tree25118'.
+#
+.createandselvehiclewithname tree25 tree25118
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -146.654118 -11.38344898 0.08326410898 7.019583574e-015 184.5 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree25118
+
+#
+# Building 'tree14119'.
+#
+.createandselvehiclewithname tree14 tree14119
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -56.14217492 6.169090957 35.68738674 7.019583574e-015 209.7391713 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14119
+
+#
+# Building 'tree24120'.
+#
+.createandselvehiclewithname tree24 tree24120
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -81.28070309 -4.86758473 27.45329185 7.019583574e-015 184.5 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree24120
+
+#
+# Building 'tree14121'.
+#
+.createandselvehiclewithname tree14 tree14121
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -60.43079851 3.796726364 59.43193412 7.019583574e-015 187.5527829 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14121
+
+#
+# Building 'tree14122'.
+#
+.createandselvehiclewithname tree14 tree14122
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -158.0897836 -10.24017136 0.976972953 7.019583574e-015 159.8381067 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14122
+
+#
+# Building 'tree14123'.
+#
+.createandselvehiclewithname tree14 tree14123
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -73.61273649 -2.312139853 85.05033047 7.019583574e-015 234.6153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14123
+
+#
+# Building 'tree14124'.
+#
+.createandselvehiclewithname tree14 tree14124
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -60.97924898 0.7588669893 84.4217785 0 -84.39749962 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14124
+
+#
+# Building 'tree24125'.
+#
+.createandselvehiclewithname tree24 tree24125
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -100.1382991 -8.37273617 31.59110156 177.544828 35.41774779 177.959381
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree24125
+
+#
+# Building 'tree14126'.
+#
+.createandselvehiclewithname tree14 tree14126
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -113.9754957 -8.845541058 66.69951667 179.3309441 -31.96526069 -154.794618
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14126
+
+#
+# Building 'tree24127'.
+#
+.createandselvehiclewithname tree24 tree24127
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -50.56579116 -0.1087080699 -23.99872546 4.60613747 186.8032593 5.195547807
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree24127
+
+#
+# Building 'tree24128'.
+#
+.createandselvehiclewithname tree24 tree24128
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -75.56573931 -2.30674429 74.65768903 -176.3820344 -3.113133189 175.6615642
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree24128
+
+#
+# Building 'tree24129'.
+#
+.createandselvehiclewithname tree24 tree24129
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -81.54931289 -6.347975128 92.20986151 7.019583574e-015 143.1928062 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree24129
+
+#
+# Building 'tree24130'.
+#
+.createandselvehiclewithname tree24 tree24130
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -101.9287175 -11.18560145 91.08943342 7.019583574e-015 184.5 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree24130
+
+#
+# Building 'tree24131'.
+#
+.createandselvehiclewithname tree24 tree24131
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -87.96889674 -5.935516858 78.6703605 177.544828 35.41774779 177.959381
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree24131
+
+#
+# Building 'tree24132'.
+#
+.createandselvehiclewithname tree24 tree24132
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -90.05063703 -9.931061553 73.23081951 6.883990396 181.8838807 0.33729954
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree24132
+
+#
+# Building 'tree14133'.
+#
+.createandselvehiclewithname tree14 tree14133
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -140.219128 -8.739139234 6.032635209 2.301048216 -11.9978948 16.42473285
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14133
+
+#
+# Building 'tree14134'.
+#
+.createandselvehiclewithname tree14 tree14134
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -145.7252996 -9.360259189 -4.447141676 -170.644673 -26.03766492 172.539104
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14134
+
+#
+# Building 'tree14135'.
+#
+.createandselvehiclewithname tree14 tree14135
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -134.6951923 -6.854150913 -7.571315546 7.019583574e-015 209.7391713 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14135
+
+#
+# Building 'tree14136'.
+#
+.createandselvehiclewithname tree14 tree14136
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -114.8567958 -9.226515506 36.95572232 7.019583574e-015 187.5527829 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14136
+
+#
+# Building 'tree14137'.
+#
+.createandselvehiclewithname tree14 tree14137
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -56.20260115 -0.5065143114 -37.15549054 169.4419946 -58.52875596 -169.6516551
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14137
+
+#
+# Building 'tree14138'.
+#
+.createandselvehiclewithname tree14 tree14138
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -138.6043671 -0.7434450697 -82.2100217 7.019583574e-015 234.6153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14138
+
+#
+# Building 'tree14139'.
+#
+.createandselvehiclewithname tree14 tree14139
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -65.12078896 -4.638502381 125.0237243 7.019583574e-015 234.6153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle tree14139
+
+#
+# Building 'r_ruin1140'.
+#
+.createandselvehiclewithname r_ruin1 r_ruin1140
+.announcestate "house"
+.alignvehicle "../island_c2p8_1109" -140.5939227 -7.022187997 26.14854905 1.96002815 180.8913143 2.313845989
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_1109.addchildvehicle r_ruin1140
+
+#
+# Island 'island_c2p8_2141'.
+#
+.createandselvehiclewithname island_c2p8_2 island_c2p8_2141
+.setposition -5339.036077 -5.820766091e-013 332.4825434
+.setdirection 0 0 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_c2p8_3142'.
+#
+.createandselvehiclewithname island_c2p8_3 island_c2p8_3142
+.setposition -4725.844935 -132.2050736 2208.865437
+.setdirection 0 0 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_c2p8_3143'.
+#
+.createandselvehiclewithname island_c2p8_3 island_c2p8_3143
+.setposition -5971.523412 -213.4587806 1899.030939
+.setdirection -7.019583574e-015 -211.5 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_c2p8_4144'.
+#
+.createandselvehiclewithname island_c2p8_4 island_c2p8_4144
+.setposition -6817.805729 167.5973493 626.2433527
+.setdirection 0 -9 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_c2p8_5145'.
+#
+.createandselvehiclewithname island_c2p8_5 island_c2p8_5145
+.setposition -4595.332155 -182.7167922 2032.134627
+.setdirection 7.019583574e-015 -133.5 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Building 'r_ruin2146'.
+#
+.createandselvehiclewithname r_ruin2 r_ruin2146
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 63.73756776 80.28790903 -19.48326315 0 -0.07460319146 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle r_ruin2146
+
+#
+# Building 'r_ruin3147'.
+#
+.createandselvehiclewithname r_ruin3 r_ruin3147
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" -98.49044558 80.0582783 -41.00370564 0 49.39923557 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle r_ruin3147
+
+#
+# Building 'tree24148'.
+#
+.createandselvehiclewithname tree24 tree24148
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 18.60858454 86.28231875 20.45335167 -2.398582126 14.83223096 -7.118372869
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree24148
+
+#
+# Building 'tree14149'.
+#
+.createandselvehiclewithname tree14 tree14149
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 40.03934273 81.39068222 37.75497572 -7.019583574e-015 134.7391713 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14149
+
+#
+# Building 'tree14150'.
+#
+.createandselvehiclewithname tree14 tree14150
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 13.69692767 84.0837354 6.451216391 -7.019583574e-015 200.6025004 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14150
+
+#
+# Building 'tree24151'.
+#
+.createandselvehiclewithname tree24 tree24151
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 27.30277858 80.46197303 -6.680273143 1.671916402 26.90795027 6.570298422
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree24151
+
+#
+# Building 'tree14152'.
+#
+.createandselvehiclewithname tree14 tree14152
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 35.97056346 80.50562593 -11.41248585 -7.019583574e-015 159.6153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14152
+
+#
+# Building 'tree14153'.
+#
+.createandselvehiclewithname tree14 tree14153
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 103.7028297 78.29771963 -77.59713143 0 84.83810674 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14153
+
+#
+# Building 'tree14154'.
+#
+.createandselvehiclewithname tree14 tree14154
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 62.24888106 79.3066803 -16.40186464 -7.019583574e-015 112.5527829 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14154
+
+#
+# Building 'tree24155'.
+#
+.createandselvehiclewithname tree24 tree24155
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 17.53574202 79.66154074 -24.95197181 7.019583574e-015 195 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree24155
+
+#
+# Building 'tree14156'.
+#
+.createandselvehiclewithname tree14 tree14156
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 54.91064214 79.40273157 -56.80938522 -7.019583574e-015 134.7391713 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14156
+
+#
+# Building 'r_bogenkaputt157'.
+#
+.createandselvehiclewithname r_bogenkaputt r_bogenkaputt157
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 68.77530973 80.82252127 28.07123509 91.10728261 23.07263607 119.4228264
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle r_bogenkaputt157
+
+#
+# Building 'r2_wallkaputtr158'.
+#
+.createandselvehiclewithname r2_wallkaputtr r2_wallkaputtr158
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 54.47419733 81.87592664 36.7611136 65.11025816 -70.45810903 -148.608975
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle r2_wallkaputtr158
+
+#
+# Building 'tree14159'.
+#
+.createandselvehiclewithname tree14 tree14159
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 78.11201188 79.57377835 -9.717588266 -7.019583574e-015 159.6153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14159
+
+#
+# Building 'tree14160'.
+#
+.createandselvehiclewithname tree14 tree14160
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 99.51452933 74.67075869 -10.71520184 -174.3630029 -13.24543801 164.9278895
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14160
+
+#
+# Building 'tree14161'.
+#
+.createandselvehiclewithname tree14 tree14161
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 81.62967338 79.96278654 25.5029726 -7.019583574e-015 159.6153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14161
+
+#
+# Building 'tree14162'.
+#
+.createandselvehiclewithname tree14 tree14162
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 94.50892484 76.00198199 -34.55675201 178.4820913 48.32516912 169.8939799
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14162
+
+#
+# Building 'tree14163'.
+#
+.createandselvehiclewithname tree14 tree14163
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 113.173058 77.1283712 -70.83878356 -7.019583574e-015 159.6153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14163
+
+#
+# Building 'tree24164'.
+#
+.createandselvehiclewithname tree24 tree24164
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 44.74909127 80.93337185 5.783721328 167.2544343 53.47203944 162.0776671
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree24164
+
+#
+# Building 'tree24165'.
+#
+.createandselvehiclewithname tree24 tree24165
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 36.00050449 81.31309261 7.59336028 7.019583574e-015 237 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree24165
+
+#
+# Building 'tree14166'.
+#
+.createandselvehiclewithname tree14 tree14166
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 34.74438456 80.3408592 -43.31387428 -7.019583574e-015 200.6025004 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14166
+
+#
+# Building 'tree25167'.
+#
+.createandselvehiclewithname tree25 tree25167
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 105.5936958 78.01677957 -65.34596661 0 78 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree25167
+
+#
+# Building 'r2_wallkaputtr168'.
+#
+.createandselvehiclewithname r2_wallkaputtr r2_wallkaputtr168
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 15.1687457 84.26180735 -42.63401847 -98.87188469 -13.84808384 4.273911199
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle r2_wallkaputtr168
+
+#
+# Building 'tree14169'.
+#
+.createandselvehiclewithname tree14 tree14169
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 62.8541379 79.67122563 92.21527695 -7.019583574e-015 134.7391713 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14169
+
+#
+# Building 'tree14170'.
+#
+.createandselvehiclewithname tree14 tree14170
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 147.0208635 60.40172738 -22.25449475 -174.3630029 -13.24543801 164.9278895
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14170
+
+#
+# Building 'tree14171'.
+#
+.createandselvehiclewithname tree14 tree14171
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" -4.240419819 79.75840297 -24.72330193 -7.019583574e-015 159.6153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14171
+
+#
+# Building 'tree24172'.
+#
+.createandselvehiclewithname tree24 tree24172
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" -22.02016792 79.80538529 -22.76812728 1.671916402 26.90795027 6.570298422
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree24172
+
+#
+# Building 'tree24173'.
+#
+.createandselvehiclewithname tree24 tree24173
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" -4.210478782 80.56586964 -5.717455798 7.019583574e-015 237 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree24173
+
+#
+# Building 'tree14174'.
+#
+.createandselvehiclewithname tree14 tree14174
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" -32.26614117 80.06003565 -87.18724806 -7.019583574e-015 159.6153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14174
+
+#
+# Building 'tree14175'.
+#
+.createandselvehiclewithname tree14 tree14175
+.announcestate "house"
+.alignvehicle "../island_c2p8_5145" 6.718663211 80.64249189 -105.7778204 -7.019583574e-015 200.6025004 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_5145.addchildvehicle tree14175
+
+#
+# Island 'island_c2p8_3176'.
+#
+.createandselvehiclewithname island_c2p8_3 island_c2p8_3176
+.setposition -5099.589936 -29.62802018 238.6501813
+.setdirection -7.019583574e-015 -210 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Island 'island_c2p8_mp177'.
+#
+.createandselvehiclewithname island_c2p8_mp island_c2p8_mp177
+.setposition -6635.791884 -2.910383046e-013 -854.9226055
+.setdirection 0 0 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Building 'tree14178'.
+#
+.createandselvehiclewithname tree14 tree14178
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" -33.17702705 35.78061193 -85.58811723 0 50.1153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14178
+
+#
+# Building 'tree14179'.
+#
+.createandselvehiclewithname tree14 tree14179
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 92.56770262 28.14936343 -9.486694339 70.23991689 74.25582168 68.88057235
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14179
+
+#
+# Building 'tree14180'.
+#
+.createandselvehiclewithname tree14 tree14180
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" -63.65058553 60.86616741 -25.06237709 0 50.1153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14180
+
+#
+# Building 'tree14181'.
+#
+.createandselvehiclewithname tree14 tree14181
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" -29.26180154 89.86249385 9.980557233 8.727616072 21.57443287 7.20733114
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14181
+
+#
+# Building 'tree14182'.
+#
+.createandselvehiclewithname tree14 tree14182
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 37.37698799 45.81576229 53.73008927 0 50.1153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14182
+
+#
+# Building 'tree24183'.
+#
+.createandselvehiclewithname tree24 tree24183
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 30.18329518 24.86120375 -89.14065513 5.374638112 2.642907379 -0.8640812283
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree24183
+
+#
+# Building 'tree24184'.
+#
+.createandselvehiclewithname tree24 tree24184
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 101.2957679 24.73565144 -13.69876451 0 -41.30719377 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree24184
+
+#
+# Building 'tree14185'.
+#
+.createandselvehiclewithname tree14 tree14185
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" -87.4177043 39.08800132 -51.56903301 7.019583574e-015 91.10250038 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14185
+
+#
+# Building 'tree25186'.
+#
+.createandselvehiclewithname tree25 tree25186
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" -81.11056267 35.21495035 -72.99148208 0 -1.431249607e-014 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree25186
+
+#
+# Building 'tree14187'.
+#
+.createandselvehiclewithname tree14 tree14187
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" -62.82986039 38.74498494 -76.76050999 0 25.23917126 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14187
+
+#
+# Building 'tree24188'.
+#
+.createandselvehiclewithname tree24 tree24188
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" -15.15249344 26.13541313 -108.8326317 1.324957104 0.3313520832 -1.577044532
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree24188
+
+#
+# Building 'tree14189'.
+#
+.createandselvehiclewithname tree14 tree14189
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 71.2823515 30.35434152 -19.99642888 0 3.052782855 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14189
+
+#
+# Building 'tree14190'.
+#
+.createandselvehiclewithname tree14 tree14190
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" -55.14585332 61.19945378 -30.93632507 0 -24.66189326 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14190
+
+#
+# Building 'tree14191'.
+#
+.createandselvehiclewithname tree14 tree14191
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 82.42258948 29.95233811 -28.5355718 0 50.1153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14191
+
+#
+# Building 'tree14192'.
+#
+.createandselvehiclewithname tree14 tree14192
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 73.78979187 25.04764569 -44.86620699 7.019583574e-015 91.10250038 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14192
+
+#
+# Building 'tree24193'.
+#
+.createandselvehiclewithname tree24 tree24193
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 44.91286373 24.50331728 -81.59649556 1.639371629 -39.72064614 -1.545645502
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree24193
+
+#
+# Building 'tree14194'.
+#
+.createandselvehiclewithname tree14 tree14194
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 125.2321963 21.92094729 -23.04053937 6.965451114 21.03846222 -13.91366119
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14194
+
+#
+# Building 'tree24195'.
+#
+.createandselvehiclewithname tree24 tree24195
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 54.90186056 31.74749914 62.40304226 5.013554876 2.321613701 -5.163114685
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree24195
+
+#
+# Building 'tree24196'.
+#
+.createandselvehiclewithname tree24 tree24196
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 71.83200183 20.06408397 -78.01622223 9.595276678 3.35165984 -4.489346762
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree24196
+
+#
+# Building 'tree24197'.
+#
+.createandselvehiclewithname tree24 tree24197
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 63.4639877 21.25268684 -85.17305968 0 -41.30719377 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree24197
+
+#
+# Building 'tree24198'.
+#
+.createandselvehiclewithname tree24 tree24198
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 115.136165 20.67060576 -48.30044948 0 -1.431249607e-014 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree24198
+
+#
+# Building 'tree24199'.
+#
+.createandselvehiclewithname tree24 tree24199
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 117.2393353 25.19669325 -37.26967219 3.552985468 -39.19136644 -2.055121715
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree24199
+
+#
+# Building 'tree24200'.
+#
+.createandselvehiclewithname tree24 tree24200
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 101.89353 21.92514566 -31.42883117 6.910482069 -2.616041326 -0.3374689329
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree24200
+
+#
+# Building 'tree14201'.
+#
+.createandselvehiclewithname tree14 tree14201
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" -70.71189083 39.03333097 -63.97112014 -179.023466 16.31084031 163.2511337
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14201
+
+#
+# Building 'tree14202'.
+#
+.createandselvehiclewithname tree14 tree14202
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" -74.36834636 60.62571464 -4.748577216 2.607670868 20.35484981 25.45766141
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14202
+
+#
+# Building 'tree14203'.
+#
+.createandselvehiclewithname tree14 tree14203
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" -25.55514069 86.03967764 -2.956254432 -4.757507996 32.37160498 -7.96371049
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14203
+
+#
+# Building 'tree14204'.
+#
+.createandselvehiclewithname tree14 tree14204
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 123.7771083 18.5318361 6.680710783 0 3.052782855 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14204
+
+#
+# Building 'tree14205'.
+#
+.createandselvehiclewithname tree14 tree14205
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 59.48902626 31.3496929 75.96150844 -9.180942316 54.09379919 -9.201665589
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14205
+
+#
+# Building 'tree14206'.
+#
+.createandselvehiclewithname tree14 tree14206
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 52.19504458 23.99668938 -97.19672659 -19.31331265 54.43246003 -20.87776834
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14206
+
+#
+# Building 'tree14207'.
+#
+.createandselvehiclewithname tree14 tree14207
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 81.10415681 16.8783851 -85.01804901 0 50.1153262 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14207
+
+#
+# Building 'r_ruin1208'.
+#
+.createandselvehiclewithname r_ruin1 r_ruin1208
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" -37.53611211 68.60369899 81.87604358 4.10767812 -8.363448695 3.929982605
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle r_ruin1208
+
+#
+# Building 'tree25209'.
+#
+.createandselvehiclewithname tree25 tree25209
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 10.98559778 20.9276405 -92.99902337 -7.535543627 -17.44022448 4.165352682
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree25209
+
+#
+# Building 'tree14210'.
+#
+.createandselvehiclewithname tree14 tree14210
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" -37.82328637 87.24363824 10.22934649 9.575730439 75.50481616 26.62224439
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle tree14210
+
+#
+# Building 'r2_wallkaputtr211'.
+#
+.createandselvehiclewithname r2_wallkaputtr r2_wallkaputtr211
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 3.782174739 41.07906283 112.7429455 99.99160112 -52.05366893 169.9394115
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle r2_wallkaputtr211
+
+#
+# Building 'r_ruin2212'.
+#
+.createandselvehiclewithname r_ruin2 r_ruin2212
+.announcestate "house"
+.alignvehicle "../island_c2p8_mp177" 92.37015278 29.11828464 -41.06337995 7.019583574e-015 140.5907805 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island_c2p8_mp177.addchildvehicle r_ruin2212
+
+sel ../..
+#
+# Clan.
+#
+.createandselclan
+.setrealname "Anton Guenther"
+.setfaction 0
+.setcurrentenergy 10000
+.setbasemaximum 10000
+.setasuser false
+.setnoticeenergy false
+.setenvironment false
+.setclancolor 0 0 0
+
+
+#
+# Entity 'navpoint213'.
+#
+.createandselvehiclewithname navpoint navpoint213
+.setposition -7740 -200 -5893
+.setdirection 0 0 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.enable
+.setvisualization "mp_vis1"
+.setsymbolicname "navpoint1"
+.setthrowevents true
+.seteventslot navpointreached "amnav1"
+sel ..
+
+
+#
+# Entity 'navpoint214'.
+#
+.createandselvehiclewithname navpoint navpoint214
+.setposition -7740 -200 -6300
+.setdirection 0 0 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.disable
+.setvisualization "mp_vis2"
+.setsymbolicname "navpoint2"
+.setthrowevents true
+.seteventslot navpointreached "amnav2"
+sel ..
+
+
+#
+# Entity 'navpoint215'.
+#
+.createandselvehiclewithname navpoint navpoint215
+.setposition -7630.42963 -200 -6652.289542
+.setdirection 0 -23.35182322 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.disable
+.setvisualization "mp_vis3"
+.setsymbolicname "navpoint3"
+.setthrowevents true
+.seteventslot navpointreached "amnav3"
+sel ..
+
+
+#
+# Entity 't_walkover216'.
+#
+.createandselvehiclewithname t_walkover t_walkover216
+.setposition -7688.135006 -207.7385271 -6530.657827
+.setdirection 0 0 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setnumcycles 1
+.setfilter playerisland
+.settriggerradius 75
+.setthrowevents true
+.seteventslot walkover "machschluss"
+sel ..
+
+
+#
+# Entity 't_walkover217'.
+#
+.createandselvehiclewithname t_walkover t_walkover217
+.setposition -7744.092471 -124.6318079 -5857.151972
+.setdirection 0 0 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setnumcycles 1
+.setfilter playermaennel
+.settriggerradius 40
+.setsymbolicname "walkover2"
+.setthrowevents false
+.seteventslot walkover "basaltswitchoff"
+sel ..
+
+
+#
+# Entity 't_waypoint218'.
+#
+.createandselvehiclewithname t_waypoint t_waypoint218
+.setposition -7532.5793 -112.3036078 -6114.68514
+.setdirection 0 0 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setsymbolicname "kreis1"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 't_waypoint219'.
+#
+.createandselvehiclewithname t_waypoint t_waypoint219
+.setposition -7530.89996 -112.3036078 -6506.437295
+.setdirection 0 0 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setsymbolicname "kreis2"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 't_waypoint220'.
+#
+.createandselvehiclewithname t_waypoint t_waypoint220
+.setposition -7903.827708 -112.3036078 -6523.74541
+.setdirection 0 0 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setsymbolicname "kreis3"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 't_waypoint221'.
+#
+.createandselvehiclewithname t_waypoint t_waypoint221
+.setposition -7936.30824 -112.3036078 -6064.952289
+.setdirection 0 0 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setsymbolicname "kreis4"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'dd_destroyed222'.
+#
+.createandselvehiclewithname dd_destroyed dd_destroyed222
+.setposition -7670.692322 -117.1001592 -5925.065907
+.setdirection 6 -106.5543153 -6.802682973
+.setrelenergy 1
+.setcinematicsequence /game/cinematics/intro_dd_destroyed_2
+.announcestate "cinematic"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'meta_guntower01223'.
+#
+.createandselvehiclewithname meta_guntower01 meta_guntower01223
+.setposition -7688.937918 -150.9140361 -5929.753461
+.setdirection 0 0 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode true
+.setcharge 1
+.setcharges 10
+.setsymbolicname "gunartefakt1"
+.setthrowevents true
+.seteventslot destroyed "playerflak_killed"
+.seteventslot built "guntowergebaut"
+sel ..
+
+
+#
+# Entity 'meta_guntower01224'.
+#
+.createandselvehiclewithname meta_guntower01 meta_guntower01224
+.setposition -7688.937918 -150.9140361 -5929.753461
+.setdirection 0 0 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode true
+.setcharge 1
+.setcharges 10
+.setsymbolicname "gunartefakt2"
+.setthrowevents true
+.seteventslot collected "gun2collect"
+sel ..
+
+
+#
+# Entity 'meta_navigationtower225'.
+#
+.createandselvehiclewithname meta_navigationtower meta_navigationtower225
+.setposition -7688.937918 -150.9140361 -5929.753461
+.setdirection 0 0 0
+.setrelenergy 1
+.announcestate "normal"
+.setvisible true
+.setartefactmode true
+.setcharge 1
+.setcharges 10
+.setsymbolicname "navartefakt"
+.setthrowevents true
+.seteventslot destroyed "playernavtower_killed"
+.seteventslot built "navtowergebaut"
+.seteventslot collected "navtowereingesammelt"
+sel ..
+
+#
+# Island 'island26226'.
+#
+.createandselvehiclewithname island26 island26226
+.setposition -7699.462068 -146.7192878 -5935.689355
+.setdirection 7.019583574e-015 113.135909 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.unlockstation
+.setswingparamsx 0 0 0
+.setswingparamsy 0 0 0
+.setswingparamsz 0 0 0
+.setthrowevents true
+sel ..
+
+#
+# Building 'a_rock03227'.
+#
+.createandselvehiclewithname a_rock03 a_rock03227
+.announcestate "house"
+.alignvehicle "../island26226" 28.92321711 23.50685554 -7.46701295 7.019583574e-015 246.864091 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle a_rock03227
+
+#
+# Building 'a_rock03228'.
+#
+.createandselvehiclewithname a_rock03 a_rock03228
+.announcestate "house"
+.alignvehicle "../island26226" 20.43036086 22.47022456 8.602702091 0 64.7387787 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle a_rock03228
+
+#
+# Building 'a_rock03229'.
+#
+.createandselvehiclewithname a_rock03 a_rock03229
+.announcestate "house"
+.alignvehicle "../island26226" -10.03666057 18.40789954 -21.25398142 7.019583574e-015 246.864091 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle a_rock03229
+
+#
+# Building 'r_ruin3230'.
+#
+.createandselvehiclewithname r_ruin3 r_ruin3230
+.announcestate "house"
+.alignvehicle "../island26226" -9.728546748 28.90851277 19.55098919 7.019583574e-015 249.9366072 0
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle r_ruin3230
+
+#
+# Building 'tree23231'.
+#
+.createandselvehiclewithname tree23 tree23231
+.announcestate "house"
+.alignvehicle "../island26226" -30.52948447 21.18778098 -2.239284054 3.26822937 145.8803873 12.33278523
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle tree23231
+
+#
+# Building 'tree24232'.
+#
+.createandselvehiclewithname tree24 tree24232
+.announcestate "house"
+.alignvehicle "../island26226" 20.75578463 23.82691893 0.683032644 3.667002683 249.044862 0.5761290044
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle tree24232
+
+#
+# Building 'tree23233'.
+#
+.createandselvehiclewithname tree23 tree23233
+.announcestate "house"
+.alignvehicle "../island26226" -10.24903951 19.38530291 -34.84009728 -73.87321309 80.1541757 -72.93314024
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle tree23233
+
+#
+# Building 'tree23234'.
+#
+.createandselvehiclewithname tree23 tree23234
+.announcestate "house"
+.alignvehicle "../island26226" -14.46030348 22.29857804 -21.29463465 -73.87321309 80.1541757 -72.93314024
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle tree23234
+
+#
+# Building 'tree25235'.
+#
+.createandselvehiclewithname tree25 tree25235
+.announcestate "house"
+.alignvehicle "../island26226" 24.7537146 25.07574598 -4.384577825 176.8751291 -62.613217 177.2331288
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle tree25235
+
+#
+# Building 'tree23236'.
+#
+.createandselvehiclewithname tree23 tree23236
+.announcestate "house"
+.alignvehicle "../island26226" 20.63378507 22.29857804 -4.501715904 -55.1295716 72.49272302 -47.68110881
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle tree23236
+
+#
+# Building 'tree23237'.
+#
+.createandselvehiclewithname tree23 tree23237
+.announcestate "house"
+.alignvehicle "../island26226" 16.08678355 21.392992 -30.44708777 60.59155576 169.1496141 1.367629831
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle tree23237
+
+#
+# Building 'tree23238'.
+#
+.createandselvehiclewithname tree23 tree23238
+.announcestate "house"
+.alignvehicle "../island26226" 10.20871578 20.81179418 -31.72545129 21.38748926 166.8513501 6.456118968
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle tree23238
+
+#
+# Building 'tree23239'.
+#
+.createandselvehiclewithname tree23 tree23239
+.announcestate "house"
+.alignvehicle "../island26226" 16.00688122 20.02716053 -23.00221125 -166.1893148 -61.24752417 169.9653594
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle tree23239
+
+#
+# Building 'tree23240'.
+#
+.createandselvehiclewithname tree23 tree23240
+.announcestate "house"
+.alignvehicle "../island26226" -1.294751094 27.52305228 22.79303426 -1.425527192 -16.68605975 -18.60450549
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle tree23240
+
+#
+# Building 'tree24241'.
+#
+.createandselvehiclewithname tree24 tree24241
+.announcestate "house"
+.alignvehicle "../island26226" -3.982986284 29.45195967 26.9251464 -172.6269414 -29.67064427 168.2083697
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle tree24241
+
+#
+# Building 'tree23242'.
+#
+.createandselvehiclewithname tree23 tree23242
+.announcestate "house"
+.alignvehicle "../island26226" -24.90704093 26.6153765 27.34597671 15.74604473 -7.865057738 14.61408252
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle tree23242
+
+#
+# Building 'tree23243'.
+#
+.createandselvehiclewithname tree23 tree23243
+.announcestate "house"
+.alignvehicle "../island26226" -27.3149854 27.6374062 12.51047531 -172.9558426 35.74436756 -148.6846619
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle tree23243
+
+#
+# Building 'tree24244'.
+#
+.createandselvehiclewithname tree24 tree24244
+.announcestate "house"
+.alignvehicle "../island26226" -6.041896612 21.65899929 -20.86829917 3.667002683 249.044862 0.5761290044
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setrelenergy 1
+.setthrowevents true
+sel ..
+island26226.addchildvehicle tree24244
+
+
+#
+# Entity 'navpoint245'.
+#
+.createandselvehiclewithname navpoint navpoint245
+.setposition -7740 -160 -5890
+.setdirection 0 0 0
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.enable
+.setvisualization "mp_vis1"
+.setsymbolicname "navpoint_start"
+.setthrowevents true
+.seteventslot navpointleft "startsound"
+sel ..
+
+sel ../..
+#
+# Clan.
+#
+.createandselclan
+.setrealname "Anton Guenther"
+.setfaction 0
+.setcurrentenergy 10000
+.setbasemaximum 10000
+.setasuser false
+.setnoticeenergy false
+.setenvironment false
+.setclancolor 0 0 0
+
+
+#
+# Entity 'camera246'.
+#
+.createandselvehiclewithname camera camera246
+.setposition -7142.844625 184.6949603 -3679.71293
+.setdirection -43.44278813 -674.8882308 0
+.setrelenergy 1
+.setcinematicsequence /game/cinematics/intro_camera
+.announcestate "cinematic"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'subtitle247'.
+#
+.createandselvehiclewithname subtitle subtitle247
+.setposition 0 0 0
+.setdirection 0 0 0
+.setrelenergy 1
+.setcinematicsequence /game/cinematics/intro_subtitle
+.announcestate "cinematic"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'cinedummy248'.
+#
+.createandselvehiclewithname cinedummy cinedummy248
+.setposition 0 0 0
+.setdirection 0 0 0
+.setcinematicsequence /game/cinematics/intro_playerlighthouse_cinedummy1
+.announcestate "normal"
+.setvisible true
+.setartefactmode false
+.settargetsymbolicname "playerlighthouse"
+.setsymbolicname "playerlighthouse_cinedummy1"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'p_shark_cin249'.
+#
+.createandselvehiclewithname p_shark_cin p_shark_cin249
+.setposition -7168.951946 231.4337177 -3840.885095
+.setdirection -2.251507777 -7.832190105 13.05114816
+.setrelenergy 1
+.setcinematicsequence /game/cinematics/intro_p_shark_2
+.announcestate "cinematic"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setsymbolicname "introjaeger1"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'p_shark_cin250'.
+#
+.createandselvehiclewithname p_shark_cin p_shark_cin250
+.setposition -7186.92668 231.4337177 -3826.690845
+.setdirection -7.775359118 -6.179860797 14.8736063
+.setrelenergy 1
+.setcinematicsequence /game/cinematics/intro_p_shark_3
+.announcestate "cinematic"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setsymbolicname "introjaeger2"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'p_shark_cin251'.
+#
+.createandselvehiclewithname p_shark_cin p_shark_cin251
+.setposition -7154.844554 231.4337177 -3854.3087
+.setdirection -3.158511927 -7.505362264 12.95611061
+.setrelenergy 1
+.setcinematicsequence /game/cinematics/intro_p_shark_4
+.announcestate "cinematic"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setsymbolicname "introjaeger3"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'p_shark_cin252'.
+#
+.createandselvehiclewithname p_shark_cin p_shark_cin252
+.setposition -7136.411995 231.4337177 -3862.205933
+.setdirection -0.4218263821 -8.002375077 12.89463702
+.setrelenergy 1
+.setcinematicsequence /game/cinematics/intro_p_shark_5_crash
+.announcestate "cinematic"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setsymbolicname "introflieger_crash1"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'p_shark_cin253'.
+#
+.createandselvehiclewithname p_shark_cin p_shark_cin253
+.setposition -7104.885709 231.4337177 -3841.387686
+.setdirection -0.02047863453 -0.0905322755 12.74595501
+.setrelenergy 1
+.setcinematicsequence /game/cinematics/intro_p_shark_6
+.announcestate "cinematic"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setsymbolicname "introjaeger4"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'p_shark_cin254'.
+#
+.createandselvehiclewithname p_shark_cin p_shark_cin254
+.setposition -7119.736637 231.4337177 -3853.202094
+.setdirection -1.020251693 -6.884334745 11.657937
+.setrelenergy 1
+.setcinematicsequence /game/cinematics/intro_p_shark_1_crash
+.announcestate "cinematic"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setsymbolicname "introflieger_crash2"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'p_shark_cin255'.
+#
+.createandselvehiclewithname p_shark_cin p_shark_cin255
+.setposition -7124.943134 246.6052142 -3825.888823
+.setdirection -0.164302031 -6.719862134 12.02720794
+.setrelenergy 1
+.setcinematicsequence /game/cinematics/intro_p_shark_7
+.announcestate "cinematic"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setsymbolicname "introjaeger5"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'p_shark_cin256'.
+#
+.createandselvehiclewithname p_shark_cin p_shark_cin256
+.setposition -7063.890206 252.2908966 -3879.05337
+.setdirection -3.612235949 -10.43199276 14.24222989
+.setrelenergy 1
+.setcinematicsequence /game/cinematics/intro_p_shark_8
+.announcestate "cinematic"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setsymbolicname "introjaeger6"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'dd257'.
+#
+.createandselvehiclewithname dd dd257
+.setposition -7300.494009 -82.19670899 -4019.655394
+.setdirection -4.166003721 2.482470789 356.0178526
+.setrelenergy 1
+.setcinematicsequence /game/cinematics/intro_dd_3
+.announcestate "cinematic"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setsymbolicname "introflieger_dd"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'flieger01258'.
+#
+.createandselvehiclewithname flieger01 flieger01258
+.setposition -7341.154111 -87.64674653 -4040.246214
+.setdirection 9.932727338 16.46744559 -14.15396798
+.setrelenergy 1
+.setcinematicsequence /game/cinematics/intro_flieger01_2
+.announcestate "cinematic"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setsymbolicname "introfreund1"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'j_scout01259'.
+#
+.createandselvehiclewithname j_scout01 j_scout01259
+.setposition -7356.747114 -96.10187814 -4011.582373
+.setdirection 1.093703104 3.975695537 -22.93105178
+.setrelenergy 1
+.setcinematicsequence /game/cinematics/intro_j_scout01_4
+.announcestate "cinematic"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setsymbolicname "introfreund2"
+.setthrowevents true
+sel ..
+
+
+#
+# Entity 'x_object260'.
+#
+.createandselvehiclewithname x_object x_object260
+.setposition -7670.404283 -117.4128684 -5923.786695
+.setdirection 0 0 0
+.setrelenergy 1
+.setcinematicsequence /game/cinematics/intro_x_object1
+.announcestate "cinematic"
+.setvisible true
+.setartefactmode false
+.setcharges 10
+.setthrowevents true
+sel ..
+
+sel ../..
+sel ..

@@ -7,6 +7,7 @@ public class ClassCommandCall implements ICommandCall {
 	private CmdPrototype prototype;
 	private NOBClazz clazz;
 	private Object[] arguments;
+	private String reference;
 
 	public ClassCommandCall() {
 	}
@@ -42,34 +43,39 @@ public class ClassCommandCall implements ICommandCall {
 		this.arguments = arguments;
 	}
 
+	public String getReference() {
+		return reference;
+	}
+
+	public void setReference(String reference) {
+		this.reference = reference;
+	}
+
 	@Override
 	public int hashCode() {
 		final int prime = 31;
 		int result = 1;
-		result = prime * result + Arrays.deepHashCode(this.arguments);
-		result = prime * result + Objects.hash(this.clazz, this.prototype);
+		result = prime * result + Arrays.deepHashCode(arguments);
+		result = prime * result + Objects.hash(clazz, prototype, reference);
 		return result;
 	}
 
 	@Override
-	public boolean equals(final Object obj) {
-		if (this == obj) {
+	public boolean equals(Object obj) {
+		if (this == obj)
 			return true;
-		}
-		if (obj == null) {
+		if (obj == null)
 			return false;
-		}
-		if (this.getClass() != obj.getClass()) {
+		if (getClass() != obj.getClass())
 			return false;
-		}
-		final ClassCommandCall other = (ClassCommandCall) obj;
-		return Arrays.deepEquals(this.arguments, other.arguments) && Objects.equals(this.clazz, other.clazz)
-				&& Objects.equals(this.prototype, other.prototype);
+		ClassCommandCall other = (ClassCommandCall) obj;
+		return Arrays.deepEquals(arguments, other.arguments) && Objects.equals(clazz, other.clazz)
+				&& Objects.equals(prototype, other.prototype) && Objects.equals(reference, other.reference);
 	}
 
 	@Override
 	public String toString() {
-		return "ClassCommandCall [prototype=" + this.prototype + ", clazz=" + this.clazz + ", arguments="
-				+ Arrays.toString(this.arguments) + "]";
+		return "ClassCommandCall [prototype=" + prototype + ", clazz=" + clazz + ", arguments="
+				+ Arrays.toString(arguments) + ", reference=" + reference + "]";
 	}
 }

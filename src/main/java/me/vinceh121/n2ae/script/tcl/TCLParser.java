@@ -16,6 +16,7 @@ import java.util.Scanner;
 import java.util.Stack;
 import java.util.function.Consumer;
 import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 import me.vinceh121.n2ae.script.ClassCommandCall;
 import me.vinceh121.n2ae.script.CmdPrototype;
@@ -64,8 +65,11 @@ public class TCLParser implements IParser {
 
 				try {
 					final ICommandCall call = this.readCommand(scan, lineNo);
-					this.commandCalls.add(call);
-					this.fireCallParsed(call);
+
+					if (call != null) {
+						this.commandCalls.add(call);
+						this.fireCallParsed(call);
+					}
 				} catch (ParseException e) {
 					if (!e.getMessage().startsWith("Unknown command") || !this.ignoreUnknownCommands) {
 						throw e;
@@ -77,7 +81,7 @@ public class TCLParser implements IParser {
 	}
 
 	private ICommandCall readCommand(final Scanner scan, final int lineNo) throws IOException, ParseException {
-		final String cmdName = scan.next();
+		String cmdName = scan.next();
 
 		if ("new".equals(cmdName)) {
 			final String className = scan.next();
@@ -97,8 +101,18 @@ public class TCLParser implements IParser {
 
 			return call;
 		} else {
+			String referenceName = null;
+
+			// parse reference call
 			if (!cmdName.startsWith(".")) {
-				throw new ParseException("Invalid command call", 0, lineNo, 0);
+				final String[] parts = cmdName.split("\\.");
+				
+				if (parts.length != 2) {
+					throw new ParseException(0, lineNo, 0);
+				}
+
+				referenceName = parts[0];
+				cmdName = parts[1];
 			}
 
 			final CmdPrototype cmd = this.recursiveGetMethod(this.getLastClazz(), cmdName.substring(1), lineNo);
@@ -130,13 +144,23 @@ public class TCLParser implements IParser {
 				case STRING:
 				case USTRING:
 				case CODE:
-					// ASCII between quotes, but doesn't contain quotes either
-					try {
-						final String quotedStr = scan.next("\"[\\p{ASCII}&&[^\"]]*\"");
-						args.add(quotedStr.substring(1, quotedStr.length() - 1));
-					} catch (InputMismatchException e) {
-						final String unquotedStr = scan.next("[\\p{ASCII}&&[^\\p{Space}]]*");
-						args.add(unquotedStr);
+				case OBJECT:
+					// ASCII with spaces between quotes, or simple string without whiteszpace or
+					// quotes
+					String token = scan.next();
+
+					if (token.startsWith("\"")) {
+						final StringBuilder str = new StringBuilder();
+						str.append(str);
+
+						while (!token.endsWith("\"")) {
+							token = scan.next();
+							str.append(token);
+						}
+
+						args.add(str.toString());
+					} else {
+						args.add(token);
 					}
 
 					break;
@@ -155,7 +179,7 @@ public class TCLParser implements IParser {
 				case VOID:
 					break;
 				default:
-					throw new ParseException("Unknown arg type" + arg, 0, lineNo, 0);
+					throw new ParseException("Unknown arg type %s in command %s".formatted(arg, cmd), 0, lineNo, 0);
 				}
 			}
 
@@ -164,6 +188,7 @@ public class TCLParser implements IParser {
 			}
 
 			final ClassCommandCall call = new ClassCommandCall();
+			call.setReference(referenceName);
 			call.setClazz(this.getLastClazz());
 			call.setPrototype(cmd);
 			call.setArguments(args.toArray());
