@@ -106,7 +106,7 @@ public class TCLParser implements IParser {
 			// parse reference call
 			if (!cmdName.startsWith(".")) {
 				final String[] parts = cmdName.split("\\.");
-				
+
 				if (parts.length != 2) {
 					throw new ParseException(0, lineNo, 0);
 				}
@@ -145,11 +145,13 @@ public class TCLParser implements IParser {
 				case USTRING:
 				case CODE:
 				case OBJECT:
-					// ASCII with spaces between quotes, or simple string without whiteszpace or
+					// ASCII with spaces between quotes, or simple string without whitespace or
 					// quotes
 					String token = scan.next();
 
-					if (token.startsWith("\"")) {
+					if (token.startsWith("\"") && token.endsWith("\"")) {
+						args.add(token.substring(1, token.length() - 1));
+					} else if (token.startsWith("\"")) {
 						final StringBuilder str = new StringBuilder();
 						str.append(str);
 
